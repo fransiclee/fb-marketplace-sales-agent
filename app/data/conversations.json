@@ -1,0 +1,459 @@
+[
+  {
+    "session_id": "1a8ecb57-ecd7-4a6a-93e3-2fef8f3638aa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Hi"
+      },
+      {
+        "role": "assistant",
+        "content": "Hi! Yes, the Vintage Wooden Bookshelf is still available. Price is $85. Ask about condition, location, or when you can pick it up."
+      },
+      {
+        "role": "user",
+        "content": "hi"
+      },
+      {
+        "role": "assistant",
+        "content": "Hi! Yes, the Vintage Wooden Bookshelf is still available. Price is $85. Ask about condition, location, or when you can pick it up."
+      },
+      {
+        "role": "user",
+        "content": "hi"
+      },
+      {
+        "role": "assistant",
+        "content": "Hi! Yes, the iPhone 12 - 64GB is still available. Price is $320. Ask about condition, location, or when you can pick it up."
+      },
+      {
+        "role": "user",
+        "content": "condition?"
+      },
+      {
+        "role": "assistant",
+        "content": "It's in Like New condition."
+      },
+      {
+        "role": "user",
+        "content": "location"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm in Midtown. We can arrange a safe meet-up spot."
+      }
+    ]
+  },
+  {
+    "session_id": "5aa3c876-2915-4995-b544-bd53383772ac",
+    "messages": [
+      {
+        "role": "user",
+        "content": "hi"
+      },
+      {
+        "role": "assistant",
+        "content": "Hi! Yes, the Vintage Wooden Bookshelf is still available. Price is $85. Ask about condition, location, or when you can pick it up."
+      },
+      {
+        "role": "user",
+        "content": "can we do cheaper?"
+      },
+      {
+        "role": "assistant",
+        "content": "The listing price is $85. Feel free to make an offer and we can work from there."
+      },
+      {
+        "role": "user",
+        "content": "50"
+      },
+      {
+        "role": "assistant",
+        "content": "It's Good condition, located in Downtown. Price is $85. Want to arrange a time to pick it up?"
+      },
+      {
+        "role": "user",
+        "content": "I mean 50$"
+      },
+      {
+        "role": "assistant",
+        "content": "Thanks for the offer. $50 is below my minimum. I can do $65. Let me know if that works."
+      },
+      {
+        "role": "user",
+        "content": "tell me today's weather"
+      },
+      {
+        "role": "assistant",
+        "content": "Here are times I'm usually free for pickup:\n• Saturday: 10:00–12:00\n• Saturday: 14:00–16:00\n• Sunday: 11:00–13:00\n• Sunday: 15:00–17:00\n• Weekday: 18:00–20:00\n\nMeet at my place or neutral spot nearby"
+      }
+    ],
+    "state": {
+      "last_offer": 50.0
+    }
+  },
+  {
+    "session_id": "4fd2cccc-dcc5-4745-80ae-cba47654bcaa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "today?"
+      },
+      {
+        "role": "assistant",
+        "content": "Here are times I'm usually free for pickup:\n• Saturday: 10:00–12:00\n• Saturday: 14:00–16:00\n• Sunday: 11:00–13:00\n• Sunday: 15:00–17:00\n• Weekday: 18:00–20:00\n\nMeet at my place or neutral spot nearby"
+      },
+      {
+        "role": "user",
+        "content": "markham?"
+      },
+      {
+        "role": "assistant",
+        "content": "It's Good condition, located in Downtown. Price is $85. Want to arrange a time to pick it up?"
+      },
+      {
+        "role": "user",
+        "content": "80dollar"
+      },
+      {
+        "role": "assistant",
+        "content": "It's Good condition, located in Downtown. Price is $85. Want to arrange a time to pick it up?"
+      },
+      {
+        "role": "user",
+        "content": "85?"
+      },
+      {
+        "role": "assistant",
+        "content": "It's Good condition, located in Downtown. Price is $85. Want to arrange a time to pick it up?"
+      },
+      {
+        "role": "user",
+        "content": "can we do 60dollar"
+      },
+      {
+        "role": "assistant",
+        "content": "It's Good condition, located in Downtown. Price is $85. Want to arrange a time to pick it up?"
+      },
+      {
+        "role": "user",
+        "content": "location?"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm in Downtown. We can arrange a safe meet-up spot."
+      }
+    ]
+  },
+  {
+    "session_id": "14f255f2-1fcc-456f-a4d4-334aa2b18a0c",
+    "messages": [
+      {
+        "role": "user",
+        "content": "hi"
+      },
+      {
+        "role": "assistant",
+        "content": "Hi! Yes, the Vintage Wooden Bookshelf is still available. Price is $85. Ask about condition, location, or when you can pick it up."
+      },
+      {
+        "role": "user",
+        "content": "weather？"
+      },
+      {
+        "role": "assistant",
+        "content": "It's Good condition, located in Downtown. Price is $85. Want to arrange a time to pick it up?"
+      }
+    ]
+  },
+  {
+    "session_id": "4abac0a8-97a8-42d4-954e-b5de52cfd93a",
+    "messages": [
+      {
+        "role": "user",
+        "content": "hi"
+      },
+      {
+        "role": "assistant",
+        "content": "Hi there! Yes, the Vintage Wooden Bookshelf is still available for $85. Let me know if you're interested!"
+      },
+      {
+        "role": "user",
+        "content": "what's the weather"
+      },
+      {
+        "role": "assistant",
+        "content": "The Vintage Wooden Bookshelf is a solid oak piece with 5 shelves. It's in good condition with minor wear and very sturdy. Let me know if you're interested!"
+      },
+      {
+        "role": "user",
+        "content": "who are you?"
+      },
+      {
+        "role": "assistant",
+        "content": "Hi there! The Vintage Wooden Bookshelf is in good condition with minor wear. It’s solid oak with 5 sturdy shelves, and I'm located in Downtown. Let me know if you’re interested!"
+      },
+      {
+        "role": "user",
+        "content": "hi"
+      },
+      {
+        "role": "assistant",
+        "content": "Hey! Yes, the Vintage Wooden Bookshelf is still available for $85. Let me know if you're interested!"
+      },
+      {
+        "role": "user",
+        "content": "where is York university"
+      },
+      {
+        "role": "assistant",
+        "content": "Hey! The Vintage Wooden Bookshelf is located in Downtown. Let me know if you're interested!"
+      },
+      {
+        "role": "user",
+        "content": "today's weather"
+      },
+      {
+        "role": "assistant",
+        "content": "Hi! I’m available for pickup this Saturday from 10:00 to 12:00 or 14:00 to 16:00. We can meet at my place or a neutral spot nearby. Let me know what works for you!"
+      },
+      {
+        "role": "user",
+        "content": "When can I pick it up"
+      },
+      {
+        "role": "assistant",
+        "content": "I’m free to meet on Saturday between 10:00–12:00 or 14:00–16:00. We can meet at my place or a neutral spot nearby!"
+      }
+    ]
+  },
+  {
+    "session_id": "e20b374e-dee2-4c48-9457-8866cafd3274",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What’s the weather like"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm just helping with this Marketplace listing, but I'm happy to answer questions about the item, price, or pickup times."
+      },
+      {
+        "role": "user",
+        "content": "When can I pick it up"
+      },
+      {
+        "role": "assistant",
+        "content": "Hey! I'm available for pickup on Saturday from 10:00 to 12:00 or 14:00 to 16:00. We can meet at my place or a neutral spot nearby!"
+      },
+      {
+        "role": "user",
+        "content": "who is the president now?"
+      },
+      {
+        "role": "assistant",
+        "content": "Hi there! The Vintage Wooden Bookshelf is in good condition with minor wear, and it's made of solid oak with 5 sturdy shelves. Let me know if you're interested!"
+      },
+      {
+        "role": "user",
+        "content": "40"
+      },
+      {
+        "role": "assistant",
+        "content": "Hi! The Vintage Wooden Bookshelf is in good condition, made of solid oak with 5 shelves. It has some minor wear but is very sturdy. Let me know if you're interested!"
+      }
+    ]
+  },
+  {
+    "session_id": "98cad6f4-c8d1-43b0-b938-5c0356099325",
+    "messages": [
+      {
+        "role": "user",
+        "content": "hi "
+      },
+      {
+        "role": "assistant",
+        "content": "available, price 85"
+      },
+      {
+        "role": "user",
+        "content": "can we do 300"
+      },
+      {
+        "role": "assistant",
+        "content": "Like New, price 320, location Midtown."
+      },
+      {
+        "role": "user",
+        "content": "can we do 300"
+      },
+      {
+        "role": "assistant",
+        "content": "iPhone 12 - 64GB, Like New, price 320, location Midtown."
+      },
+      {
+        "role": "user",
+        "content": "can we do 300 dollar"
+      },
+      {
+        "role": "assistant",
+        "content": "iPhone 12 - 64GB, Like New, price 320, location Midtown."
+      },
+      {
+        "role": "user",
+        "content": "can we do 300"
+      },
+      {
+        "role": "assistant",
+        "content": "good condition, price 85, location Downtown"
+      },
+      {
+        "role": "user",
+        "content": "can we do 300？"
+      },
+      {
+        "role": "assistant",
+        "content": "price 300"
+      },
+      {
+        "role": "user",
+        "content": "can we do 300"
+      },
+      {
+        "role": "assistant",
+        "content": "price 300"
+      },
+      {
+        "role": "user",
+        "content": "can we do 200"
+      },
+      {
+        "role": "assistant",
+        "content": "lowest 260"
+      },
+      {
+        "role": "user",
+        "content": "can we do 300"
+      },
+      {
+        "role": "assistant",
+        "content": "ok, price 300, meet at my place or neutral spot nearby."
+      },
+      {
+        "role": "user",
+        "content": "can we do 290"
+      },
+      {
+        "role": "assistant",
+        "content": "ok, price 290, meet at 571 Country Glen Rd, Markham, ON L6B 1E8"
+      },
+      {
+        "role": "user",
+        "content": "okay"
+      },
+      {
+        "role": "assistant",
+        "content": "Like New, price 320, location Midtown."
+      },
+      {
+        "role": "user",
+        "content": "320"
+      },
+      {
+        "role": "assistant",
+        "content": "Like New, price 320, location Midtown."
+      },
+      {
+        "role": "user",
+        "content": "can we do 300"
+      },
+      {
+        "role": "assistant",
+        "content": "ok, price 300, meet at 571 Country Glen Rd, Markham, ON L6B 1E8"
+      },
+      {
+        "role": "user",
+        "content": "300"
+      },
+      {
+        "role": "assistant",
+        "content": "Like New, price 320, location Midtown."
+      },
+      {
+        "role": "user",
+        "content": "300"
+      },
+      {
+        "role": "assistant",
+        "content": "Like New, price 320, location Midtown."
+      },
+      {
+        "role": "user",
+        "content": "300"
+      },
+      {
+        "role": "assistant",
+        "content": "Like New, price 320, location Midtown."
+      }
+    ],
+    "state": {
+      "last_offer": 300.0
+    }
+  },
+  {
+    "session_id": "2dc570b1-de69-424e-99ba-a700edc7ae39",
+    "messages": [
+      {
+        "role": "user",
+        "content": "300"
+      },
+      {
+        "role": "assistant",
+        "content": "good condition, price 85, location Downtown"
+      },
+      {
+        "role": "user",
+        "content": "200"
+      },
+      {
+        "role": "assistant",
+        "content": "Like New, price 320, location Midtown."
+      },
+      {
+        "role": "user",
+        "content": "300"
+      },
+      {
+        "role": "assistant",
+        "content": "ok, price 300, meet at Pick up location: 571 Country Glen Rd, Markham, ON L6B 1E8"
+      },
+      {
+        "role": "user",
+        "content": "200"
+      },
+      {
+        "role": "assistant",
+        "content": "lowest 260, pick up at 571 Country Glen Rd, Markham."
+      },
+      {
+        "role": "user",
+        "content": "200"
+      },
+      {
+        "role": "assistant",
+        "content": "lowest 260, pick up at 571 Country Glen Rd, Markham."
+      },
+      {
+        "role": "user",
+        "content": "300"
+      },
+      {
+        "role": "assistant",
+        "content": "ok, price 300, meet at Pick up location: 571 Country Glen Rd, Markham, ON L6B 1E8"
+      }
+    ],
+    "state": {
+      "last_offer": 300.0
+    }
+  }
+]
